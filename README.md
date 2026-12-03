@@ -61,7 +61,11 @@ use {
     'barrientosvctor/abyss.nvim',
     lazy = false,
     priority = 1000,
-    opts = {}
+    opts = {},
+    config = function(_, opts)
+      require("abyss").setup(opts)
+      vim.cmd.colorscheme("abyss")
+    end
 }
 ```
 
@@ -287,7 +291,11 @@ vim.g.lightline = {colorscheme: 'abyss_boreal'}
     'barrientosvctor/abyss.nvim',
     lazy = false,
     priority = 1000,
-    opts = {}
+    opts = {},
+    config = function(_, opts)
+      require("abyss").setup(opts)
+      vim.cmd.colorscheme("abyss")
+    end
 }
 ```
 
