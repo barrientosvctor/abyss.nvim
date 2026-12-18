@@ -342,6 +342,30 @@ function M.get(user_opts, spec)
 
     -- aerial
     groups.AerialLine = { fg = spec.dirtree.curline, bg = none, sp = spec.dirtree.curline, underline = true }
+
+    -- DAP UI
+    groups.DapUIPlayPause = { link = "healthSuccess" }
+    groups.DapUIPlayPauseNC = { link = "DapUIPlayPause" }
+
+    groups.DapUIStop = { link = "healthError" }
+    groups.DapUIStopNC = { link = "DapUIStop" }
+
+    groups.DapUIRestart = { link = "healthWarning" }
+    groups.DapUIRestartNC = { link = "DapUIRestart" }
+
+    groups.DapUIStepBack = { link = "Identifier" }
+    groups.DapUIStepBackNC = { link = "DapUIStepBack" }
+
+    groups.DapUIStepInto = { link = "Identifier" }
+    groups.DapUIStepIntoNC = { link = "DapUIStepInto" }
+
+    groups.DapUIStepOut = { link = "Identifier" }
+    groups.DapUIStepOutNC = { link = "DapUIStepOut" }
+
+    groups.DapUIStepOver = { link = "Identifier" }
+    groups.DapUIStepOverNC = { link = "DapUIStepOver" }
+
+    groups.DapUIDecoration = { fg = spec.syntax.special }
   end
 
   return groups
